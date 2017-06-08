@@ -43,6 +43,41 @@ within the `<ul></ul>` tags.
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Team and Team Member Pages
+### Creating your Personal Page
+1\. Add a picture (about 600x600 size) to `project_root/assets/images/` named `your_name.jpg` (or `your_name.png`).
+
+2\. Copy and paste an existing file in `project_root/people/`. You can use `ashkan.html` or `caleb.html` as references.
+
+3\. Update your information as needed. Make sure to change your picture and name: 
+`<div id="image-container"><img src="../images/people/your_name.jpg" alt="Your_Name" /></div>`. <br>
+Make sure to also change the webpage title:
+`<title>ANRL at UT Dallas | Your_Name </title>`, email address, and any other external links. <br>
+If you add external anchor links (surrounded by `<a></a>` tags), make sure to add the `target="_blank"` attribute so that your anchor tags read: `<a href="https://a_website" target="_blank"></a>`.
+
+### `team.html` Page
+1\. Copy and paste an existing profile information "tile" from your respective section (_Ph.D_, _Master_, or _Undergraduate_):
+~~~~
+<div class="tile">
+  <a class="member-link" href="people/your_name.html" target="_blank">
+  <div class="item">
+    <div class="image image-container" style="background-image:url(images/people/your_name.jpg)"></div>
+    <div class="info">
+      <section class="scrollable">
+        <p>[Degree] student, Department of [Your_Department]</p>
+        <p>Research Interest: [Your_research_interests]</p>
+      </section>
+    </div>
+    <div class="name">[Your_Name]</div>
+  </div>
+  </a>
+</div>
+~~~~
+
+2\. Make sure to update your picture: <br>
+`<div class="image image-container" style="background-image:url(images/people/your_name.jpg)"></div>`.
+
+3\. Try to keep your "about" information in the tile brief. You can add more information in your [personal page](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials/#creating-your-personal-page) located in `project_root/people/`.
+
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Publication Page
