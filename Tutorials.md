@@ -9,7 +9,7 @@ If you have any questions, please leave a message in the Slack `#lab-website` ch
 - [Publication Page](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#publication-page)
 - [Resources Page](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#resources-page)
 - [Gallery](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#gallery)
-- [Other Information](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#other-information)
+- [Additional Information](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#additional-information)
 <br><br>
 
 ## Basic HTML and CSS
@@ -168,7 +168,11 @@ Follow the following format within the table located in `<!-- start conference -
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Gallery
+
+
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
-## Other Information
+## Additional Information
+- When add links, make sure to include the `target="_blank"` attribute within the `<a></a>` tags.
+
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
