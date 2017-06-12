@@ -14,6 +14,7 @@ If you have any questions, please leave a message in the Slack `#lab-website` ch
 
 ## Basic HTML and CSS
 You can view the W3 [page](https://www.w3.org/Style/Examples/011/firstcss.en.html) on basic HTML and CSS if you want to learn more.
+
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Announcements and News
