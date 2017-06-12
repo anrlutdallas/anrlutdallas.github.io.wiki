@@ -81,9 +81,90 @@ If you add external anchor links (surrounded by `<a></a>` tags), make sure to ad
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Publication Page
+### Journals
+Follow the following format within the table located in `<!-- start journal -->` and `<!-- start table wrapper -->`: <br>
+(Note that following snipped should be within the `<tbody></tbody>` tags.)
+~~~~
+<tr>
+  <td>
+    Number
+  </td>
+  <td>
+    <span itemprop="datePublished">
+      Year_Published
+    </span>
+  </td>
+  <td>
+    <a href="dblp-author-link-if-found" itemprop="url" target="_blank">
+      <span itemprop="name">
+        Author_Name
+      </span>
+    </a>
+    ,
+    <a href="dblp-author-link-if-found" itemprop="url" target="_blank">
+      <span itemprop="name">
+        Author_Name
+      </span>
+    </a>
+  </td>
+  <td>
+     <a href="google-scholar-link-to-journal" target="_blank">
+       <span class="title" itemprop="name">
+         Title_Of_Journal_Publication.
+       </span>
+     </a>
+  </td>
+  <td>
+    <a href="dblp-link-to-journal-if-found" target="_blank">
+      <span itemprop="isPartOf" itemscope="" itemtype="http://schema.org/Periodical">
+        <span itemprop="name">
+          Optical Switching and Networking
+        </span>
+      </span>
+      <span itemprop="isPartOf" itemscope="" itemtype="http://schema.org/PublicationVolume">
+        <span itemprop="volumeNumber">
+          Volume_Number
+        </span>
+      </span>
+    </a>
+  </td>
+</tr>
+~~~~
+If dblp links are not found, use Google Scholar, IEEE Xplore, or ACM links instead.
+
+###
+Conferences
+Follow the following format within the table located in `<!-- start conference -->` and `<!-- start table wrapper -->`: <br>
+(Note that following snipped should be within the `<tbody></tbody>` tags.)
+~~~~
+<tr>
+  <td class="pub-number">Number</td>
+  <td>
+    <span itemprop="datePublished">2017</span>
+  </td>
+  <td>Authors_In_Order</td>
+  <td>
+    <a href="link-to-conference-publication" target="_blank">
+      <span class="title" itemprop="name">
+        Name_Of_Conference_Publication
+      </span>
+    </a>
+  </td>
+  <td>
+    <a href="link-to-conference-for-publication" target="_blank">
+      <span itemprop="isPartOf" itemscope="" itemtype="http://schema.org/Series">
+        Conference [space] Year
+      </span>
+    </a>
+  </td>
+</tr>
+~~~~
+
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Resources Page
+
+
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Gallery
