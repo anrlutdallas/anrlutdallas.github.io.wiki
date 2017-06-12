@@ -80,7 +80,8 @@ If you add external anchor links (surrounded by `<a></a>` tags), make sure to ad
 
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
-## Publication Page
+## Publication Page 
+(Located in `publications.html`)
 ### Journals
 Follow the following format within the table located in `<!-- start journal -->` and `<!-- start table wrapper -->`: <br>
 (Note that following snipped should be within the `<tbody></tbody>` tags.)
@@ -163,7 +164,42 @@ Follow the following format within the table located in `<!-- start conference -
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Resources Page
+(Located in `resources.html`)<br>
+**Note:** You can also link to lab members or web sources via `<a></a>` tags.
 
+### Documents
+1\. Upload your document to `project_root/resource/document/`.
+
+2\. Within the `<tbody></tbody>` tags of the document table (under `<!-- document table -->`), add the following:
+~~~~
+<tr>
+  <td><a href="https://docs.google.com/gview?embedded=true&url=https://anrlutdallas.github.io/resource/document/your_document_file" target="_blank">
+  Name_Of_Your_Document [usually the document title]
+  </a></td>
+  <td>
+    Short_Description_Of_Your_Document
+  </td>
+  <td><a href="/people/your_name.html" target="_blank">Your_Name</a></td>
+  <td>Date_Uploaded [Mo. Day, Year]</td>
+</tr>
+~~~~
+
+### Slides
+1\. Upload your slides deck to `project_root/resources/slide/`.
+
+2\. Within the `<tbody></tbody>` tags of the slides table (under `<!-- slides table -->`), add the following:
+~~~~
+<tr>
+  <td><a href="https://docs.google.com/gview?embedded=true&url=https://anrlutdallas.github.io/resource/slide/IoT-fog=research%20Directions.pdf" target="_blank">
+  Name_Of_Slides [usually the title]
+  </a></td>
+  <td>
+    Description_Of_Slides
+  </td>
+  <td><a href="/people/your_name.html" target="_blank">Your_Name</a></td>
+  <td>Date_Uploaded [Mo. Day, Year]</td>
+</tr>
+~~~~
 
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
@@ -174,5 +210,6 @@ Follow the following format within the table located in `<!-- start conference -
 
 ## Additional Information
 - When add links, make sure to include the `target="_blank"` attribute within the `<a></a>` tags.
+- When adding information about lab members, documents, or publications, you can link to the referenced people or topics within `<a></a>` tags.
 
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
