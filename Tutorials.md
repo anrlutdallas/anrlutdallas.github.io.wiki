@@ -204,7 +204,25 @@ Follow the following format within the table located in `<!-- start conference -
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Gallery
+(Located in `team.html`)
 
+1\. In the `team.html` page, create the following under the `<figure class="slider"></figure>` tags<br> 
+(under `<!-- start mini gallery -->`):
+~~~~
+<figure>
+  <a href="flickr_album_link" target="_blank">
+    <img src="link_to_your_image" alt>
+    <figcaption>Your_Caption</figcaption>
+  </a>
+</figure>
+~~~~
+
+2\. Upload you pictures to Flickr either under an existing album or new album. Albums are located under<br> 
+`You > Albums` on the Flickr website.
+
+3\. On the Flickr page, navigate to the page containing your album. In the "header" image, click on the share button (arrow curved right next to the book button). Replace `flickr_album_link` in step `1.` with the selected link. Close the dialog box.
+
+4\. Within the album page, find a picture your would like to use in the carousel, and click on the image. You should be redirected to a Flickr page containing only a single image. Click on the download button (downward pointing arrow with an underline) and right click on a menu option that is at least 1000px in width. Then, select `copy link address`. Paste the link address, replacing `link_to_your_image` in step `1.`
 
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
