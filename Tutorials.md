@@ -1,6 +1,7 @@
 # Tutorials
 If you are a member of ANRL, find out how to update various portions on the webpage here! <br>
-The first step is to create a personal webpage on the lab website. For that refer to [Team and Team Member Pages](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#team-and-team-member-pages)
+The first step is to create a personal webpage on the lab website. For that refer to [Team and Team Member Pages](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#team-and-team-member-pages) <br>
+## You have questions?
 If you have any questions, please leave a message in the Slack `#lab-website` channel.
 
 # Contents:
@@ -103,36 +104,22 @@ Follow the following format within the table located in `<!-- start journal -->`
     </span>
   </td>
   <td>
-    <a href="dblp-author-link-if-found" itemprop="url" target="_blank">
-      <span itemprop="name">
-        Author_Name
-      </span>
-    </a>
-    ,
-    <a href="dblp-author-link-if-found" itemprop="url" target="_blank">
-      <span itemprop="name">
-        Author_Name
-      </span>
+    <a href="put_here_link-to-author" itemprop="url" target="_blank">
+      <span itemprop="name">First Author_Name</span>
+    </a>,
+    <a href="put_here_link-to-autho" itemprop="url" target="_blank">
+      <span itemprop="name">Second Author_Name</span>
     </a>
   </td>
   <td>
-     <a href="google-scholar-link-to-journal" target="_blank">
-       <span class="title" itemprop="name">
-         Title_Of_Journal_Publication.
-       </span>
+     <a href="put_here_link-to-paper" target="_blank">
+       <span class="title" itemprop="name">Title_Of_The_Paper</span>
      </a>
   </td>
   <td>
-    <a href="dblp-link-to-journal-if-found" target="_blank">
+    <a href="put_here_link-to-journal-website" target="_blank">
       <span itemprop="isPartOf" itemscope="" itemtype="http://schema.org/Periodical">
-        <span itemprop="name">
-          Optical Switching and Networking
-        </span>
-      </span>
-      <span itemprop="isPartOf" itemscope="" itemtype="http://schema.org/PublicationVolume">
-        <span itemprop="volumeNumber">
-          Volume_Number
-        </span>
+        <span itemprop="name">Journal of Optical Networking, Vol 33</span>
       </span>
     </a>
   </td>
