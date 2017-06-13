@@ -137,19 +137,22 @@ Follow the following format within the table located in `<!-- start conference -
   <td>
     <span itemprop="datePublished">2017</span>
   </td>
-  <td>Authors_In_Order</td>
   <td>
-    <a href="link-to-conference-publication" target="_blank">
-      <span class="title" itemprop="name">
-        Name_Of_Conference_Publication
-      </span>
+   <a href="put_here_link-to-author" itemprop="url" target="_blank">
+      <span itemprop="name">First Author_Name</span>
+    </a>,
+    <a href="put_here_link-to-autho" itemprop="url" target="_blank">
+      <span itemprop="name">Second Author_Name</span>
     </a>
   </td>
   <td>
-    <a href="link-to-conference-for-publication" target="_blank">
-      <span itemprop="isPartOf" itemscope="" itemtype="http://schema.org/Series">
-        Conference [space] Year
-      </span>
+    <a href="put_here_link-to-paper" target="_blank">
+      <span class="title" itemprop="name">Name_Of_Conference_Paper</span>
+    </a>
+  </td>
+  <td>
+    <a href="put_here_link-to-conference-website" target="_blank">
+      <span itemprop="isPartOf" itemscope="" itemtype="http://schema.org/Series">Conference_Name_and_Year</span>
     </a>
   </td>
 </tr>
