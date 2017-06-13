@@ -1,5 +1,6 @@
 # Tutorials
 If you are a member of ANRL, find out how to update various portions on the webpage here! <br>
+The first step is to create a personal webpage on the lab website. For that refer to [Team and Team Member Pages](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#team-and-team-member-pages)
 If you have any questions, please leave a message in the Slack `#lab-website` channel.
 
 # Contents:
@@ -18,25 +19,25 @@ You can view the W3 [page](https://www.w3.org/Style/Examples/011/firstcss.en.htm
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Announcements and News
-Announcements and News are located in both the `index.html` and `news.html` pages.
+Announcements and News are located in both the `index.html` and `news.html` pages. Make sure to add your news or announcements to both. Add the information to the **top** of the list. <br>
+Add information within the `<li></li>` tags, which are surrounded by corresponding `<ul></ul>` tags. 
 ### `index.html` Page 
 1\. Find the section labeled `<!-- start events -->`.
 
-2a\. For the _Announcements_ portion, add information within the `<li></li>` tags, which are surrounded by corresponding `<ul></ul>` tags. Add the information to the **top** of the list For example,
+2a\. For the _Announcements_ portion, 
 ~~~
 <li>
   Your_announcement.
 </li>
 ~~~~
-2b\. For the _News_ portion, add information to the **top** of the list:	
+2b\. For the _News_ portion,	
 ~~~~
 <li>
   <span class="date">Your_Date</span> Your_news.</span>
 </li>
 ~~~~
-within the `<ul></ul>` tags.
 
-3\. Combined, the number of announcements and news items should not exceed 5. Remove items from the bottom of the announcement and/or news list(s).
+3\. Combined, the number of announcements and news items should not exceed 5. Remove items from the bottom of the announcement and/or news list(s) when you add a new one.
 
 ### `news.html` Page
 1\. Add information within the `<li></li>` tags, which are surrounded by corresponding `<ul></ul>` tags. Add to the **top** of each corresponding list. Do not remove any existing information unless it is inaccurate.
@@ -55,7 +56,7 @@ Make sure to also change the webpage title:
 `<title>ANRL at UT Dallas | Your_Name </title>`, email address, and any other external links. <br>
 If you add external anchor links (surrounded by `<a></a>` tags), make sure to add the `target="_blank"` attribute so that your anchor tags read: `<a href="https://a_website" target="_blank"></a>`.
 
-### `team.html` Page
+### Adding your information to `team.html` Page
 1\. Copy and paste an existing profile information "tile" from your respective section (_Ph.D_, _Master_, or _Undergraduate_):
 ~~~~
 <div class="tile">
@@ -82,7 +83,12 @@ If you add external anchor links (surrounded by `<a></a>` tags), make sure to ad
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Publication Page 
-(Located in `publications.html`)
+(Located in `publications.html`) <br>
+
+### General Rules
+* Try to use links as much as you can. For instance, link the author names to their corresponding team page (if they are member of our lab), the title of your paper to the paper download page, the conference name to the website of the conference. 
+* Always use `target="_black"` in your links, so they open in a new tab. <br>
+* The name of the conferences and journals must be abbreviated (e.g. GLOBECOM 2017, instead of the full name).
 ### Journals
 Follow the following format within the table located in `<!-- start journal -->` and `<!-- start table wrapper -->`: <br>
 (Note that following snipped should be within the `<tbody></tbody>` tags.)
@@ -208,6 +214,14 @@ Follow the following format within the table located in `<!-- start conference -
 Upload you pictures to Flickr either under an existing album or new album. Albums are located under<br> 
 `You > Albums` on the Flickr website.
 
+To post pictures in the Flickr gallery
+1. Use the credentials provided on our slack channel #management to log in to flickr.com
+2. Click on the upload button (cloud icon)
+3. Browse the pictures from the event (only pictures from one event; if you have multiple events, you need to make multiple albums)
+4. Select all the pictures in the Flickr dashboard, and then click the "Add to albums" button
+5. You will be asked to enter title of the album. Name the album
+6. You will be asked to enter description of the album. add the description of the album (e.g. date, location, purpose, etc.)
+7. Click done, and then click "Upload"
 
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
