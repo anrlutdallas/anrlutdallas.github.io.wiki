@@ -105,10 +105,10 @@ Follow the following format within the table located in `<!-- start journal -->`
   </td>
   <td>
     <a href="put_here_link-to-author" itemprop="url" target="_blank">
-      <span itemprop="name">First Author_Name</span>
+      <span itemprop="name">First_Author_Name</span>
     </a>,
     <a href="put_here_link-to-autho" itemprop="url" target="_blank">
-      <span itemprop="name">Second Author_Name</span>
+      <span itemprop="name">Second_Author_Name</span>
     </a>
   </td>
   <td>
@@ -119,7 +119,7 @@ Follow the following format within the table located in `<!-- start journal -->`
   <td>
     <a href="put_here_link-to-journal-website" target="_blank">
       <span itemprop="isPartOf" itemscope="" itemtype="http://schema.org/Periodical">
-        <span itemprop="name">Journal of Optical Networking, Vol 33</span>
+        <span itemprop="name">Title_of_Journal_and_volume</span>
       </span>
     </a>
   </td>
@@ -139,15 +139,15 @@ Follow the following format within the table located in `<!-- start conference -
   </td>
   <td>
    <a href="put_here_link-to-author" itemprop="url" target="_blank">
-      <span itemprop="name">First Author_Name</span>
+      <span itemprop="name">First_Author_Name</span>
     </a>,
     <a href="put_here_link-to-autho" itemprop="url" target="_blank">
-      <span itemprop="name">Second Author_Name</span>
+      <span itemprop="name">Second_Author_Name</span>
     </a>
   </td>
   <td>
     <a href="put_here_link-to-paper" target="_blank">
-      <span class="title" itemprop="name">Name_Of_Conference_Paper</span>
+      <span class="title" itemprop="name">Title_Of_The_Paper</span>
     </a>
   </td>
   <td>
