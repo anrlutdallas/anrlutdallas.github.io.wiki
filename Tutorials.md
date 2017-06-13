@@ -208,7 +208,6 @@ Follow the following format within the table located in `<!-- start conference -
 Upload you pictures to Flickr either under an existing album or new album. Albums are located under<br> 
 `You > Albums` on the Flickr website.
 
-<br><br>
 
 <br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
