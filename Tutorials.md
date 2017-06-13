@@ -5,6 +5,7 @@ The first step is to create a personal webpage on the lab website. For that refe
 If you have any questions, please leave a message in the Slack `#lab-website` channel.
 
 # Contents:
+- [Basic Git Cheatsheet](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#basic-git-cheatsheet)
 - [Basic HTML and CSS](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#basic-html-and-css)
 - [Announcements and News](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#announcements-and-news)
 - [Team and Team Member Pages](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#team-and-team-member-pages)
@@ -13,6 +14,12 @@ If you have any questions, please leave a message in the Slack `#lab-website` ch
 - [Gallery](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#gallery)
 - [Additional Information](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#additional-information)
 <br><br>
+
+
+## Basic Git Cheatsheet
+You can find a cheatsheet for common Git commands [here](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf).
+
+<br>([Top](https://github.com/anrlutdallas/anrlutdallas.github.io/wiki/Tutorials#tutorials))
 
 ## Basic HTML and CSS
 You can view the W3 [page](https://www.w3.org/Style/Examples/011/firstcss.en.html) on basic HTML and CSS if you want to learn more.
